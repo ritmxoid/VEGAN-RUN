@@ -271,6 +271,287 @@ const THEME_PALETTES: ThemePalette[] = [
     butcherShirt: '#DC2626',
     butcherApron: '#F8FAFC',
   },
+  {
+    id: 'african',
+    skyTop: '#C2410C',
+    skyMid: '#F59E0B',
+    skyLow: '#9A3412',
+    skyBottom: '#6B2810',
+    sunGlow: 'rgba(254, 240, 138, 0.92)',
+    sidewalkA: '#E7B977',
+    sidewalkB: '#DDA963',
+    roadA: '#A85832',
+    roadB: '#994E2B',
+    tileLine: 'rgba(120, 53, 15, 0.24)',
+    cobbleHighlight: 'rgba(253, 224, 71, 0.14)',
+    curbA: '#FACC15',
+    curbB: '#16A34A',
+    counterSide: '#78350F',
+    counterFront: '#92400E',
+    counterTop: '#B45309',
+    counterTopVegan: '#D97706',
+    counterStroke: '#451A03',
+    postColor: '#5C2D0E',
+    awningPairs: [
+      ['#EA580C', '#FEF08A'],
+      ['#15803D', '#FACC15'],
+      ['#B91C1C', '#FDE68A'],
+    ],
+    butcherShirt: '#EA580C',
+    butcherApron: '#FEF3C7',
+  },
+  {
+    id: 'chukotka',
+    skyTop: '#042F2E',
+    skyMid: '#0F766E',
+    skyLow: '#334155',
+    skyBottom: '#1E293B',
+    sunGlow: 'rgba(110, 231, 183, 0.65)',
+    sidewalkA: '#E0F2FE',
+    sidewalkB: '#BAE6FD',
+    roadA: '#94A3B8',
+    roadB: '#7DD3FC',
+    tileLine: 'rgba(255, 255, 255, 0.42)',
+    cobbleHighlight: 'rgba(224, 242, 254, 0.3)',
+    curbA: '#F8FAFC',
+    curbB: '#38BDF8',
+    counterSide: '#38BDF8',
+    counterFront: '#7DD3FC',
+    counterTop: '#BAE6FD',
+    counterTopVegan: '#E0F2FE',
+    counterStroke: '#0369A1',
+    postColor: '#0284C7',
+    awningPairs: [
+      ['#0284C7', '#F0F9FF'],
+      ['#0D9488', '#ECFEFF'],
+    ],
+    butcherShirt: '#0369A1',
+    butcherApron: '#F0F9FF',
+  },
+  {
+    id: 'lunar',
+    skyTop: '#020617',
+    skyMid: '#0F172A',
+    skyLow: '#1E293B',
+    skyBottom: '#0F172A',
+    sunGlow: 'rgba(147, 197, 253, 0.55)',
+    sidewalkA: '#94A3B8',
+    sidewalkB: '#8595AA',
+    roadA: '#64748B',
+    roadB: '#55657B',
+    tileLine: 'rgba(226, 232, 240, 0.2)',
+    cobbleHighlight: 'rgba(248, 250, 252, 0.14)',
+    curbA: '#E2E8F0',
+    curbB: '#38BDF8',
+    counterSide: '#334155',
+    counterFront: '#475569',
+    counterTop: '#CBD5E1',
+    counterTopVegan: '#E0F2FE',
+    counterStroke: '#0F172A',
+    postColor: '#94A3B8',
+    awningPairs: [
+      ['#334155', '#38BDF8'],
+      ['#1E293B', '#E2E8F0'],
+    ],
+    butcherShirt: '#E2E8F0',
+    butcherApron: '#38BDF8',
+  },
+  {
+    id: 'mars',
+    skyTop: '#451A03',
+    skyMid: '#C2410C',
+    skyLow: '#7C2D12',
+    skyBottom: '#431407',
+    sunGlow: 'rgba(253, 186, 116, 0.78)',
+    sidewalkA: '#EA580C',
+    sidewalkB: '#D94E0A',
+    roadA: '#9A3412',
+    roadB: '#862B0E',
+    tileLine: 'rgba(254, 215, 170, 0.2)',
+    cobbleHighlight: 'rgba(251, 146, 60, 0.18)',
+    curbA: '#F97316',
+    curbB: '#E2E8F0',
+    counterSide: '#7C2D12',
+    counterFront: '#9A3412',
+    counterTop: '#CBD5E1',
+    counterTopVegan: '#DCFCE7',
+    counterStroke: '#431407',
+    postColor: '#CBD5E1',
+    awningPairs: [
+      ['#EA580C', '#F8FAFC'],
+      ['#B91C1C', '#FDBA74'],
+    ],
+    butcherShirt: '#F97316',
+    butcherApron: '#F8FAFC',
+  },
+  {
+    id: 'underwater',
+    skyTop: '#082F49',
+    skyMid: '#0E7490',
+    skyLow: '#115E59',
+    skyBottom: '#064E3B',
+    sunGlow: 'rgba(103, 232, 249, 0.65)',
+    sidewalkA: '#2DD4BF',
+    sidewalkB: '#14B8A6',
+    roadA: '#0F766E',
+    roadB: '#0D9488',
+    tileLine: 'rgba(165, 243, 252, 0.25)',
+    cobbleHighlight: 'rgba(254, 240, 138, 0.14)',
+    curbA: '#F472B6',
+    curbB: '#22D3EE',
+    counterSide: '#0E7490',
+    counterFront: '#0891B2',
+    counterTop: '#5EEAD4',
+    counterTopVegan: '#99F6E4',
+    counterStroke: '#134E4A',
+    postColor: '#0F766E',
+    awningPairs: [
+      ['#06B6D4', '#FDE047'],
+      ['#EC4899', '#A5F3FC'],
+    ],
+    butcherShirt: '#0891B2',
+    butcherApron: '#ECFEFF',
+  },
+  {
+    id: 'halloween',
+    skyTop: '#0F0720',
+    skyMid: '#4C1D95',
+    skyLow: '#2E1065',
+    skyBottom: '#1A0B2E',
+    sunGlow: 'rgba(251, 146, 60, 0.8)',
+    sidewalkA: '#4C1D95',
+    sidewalkB: '#3B0764',
+    roadA: '#312E81',
+    roadB: '#252166',
+    tileLine: 'rgba(249, 115, 22, 0.25)',
+    cobbleHighlight: 'rgba(192, 132, 252, 0.14)',
+    curbA: '#F97316',
+    curbB: '#A855F7',
+    counterSide: '#3B0764',
+    counterFront: '#581C87',
+    counterTop: '#7E22CE',
+    counterTopVegan: '#9333EA',
+    counterStroke: '#1E1B4B',
+    postColor: '#2E1065',
+    awningPairs: [
+      ['#F97316', '#18181B'],
+      ['#7E22CE', '#FACC15'],
+    ],
+    butcherShirt: '#7E22CE',
+    butcherApron: '#FDBA74',
+  },
+  {
+    id: 'underground',
+    skyTop: '#09090B',
+    skyMid: '#18181B',
+    skyLow: '#27272A',
+    skyBottom: '#09090B',
+    sunGlow: 'rgba(232, 121, 249, 0.55)',
+    sidewalkA: '#27272A',
+    sidewalkB: '#1F1F23',
+    roadA: '#18181B',
+    roadB: '#121215',
+    tileLine: 'rgba(34, 211, 238, 0.28)',
+    cobbleHighlight: 'rgba(217, 70, 239, 0.16)',
+    curbA: '#D946EF',
+    curbB: '#06B6D4',
+    counterSide: '#18181B',
+    counterFront: '#27272A',
+    counterTop: '#3F3F46',
+    counterTopVegan: '#064E3B',
+    counterStroke: '#22D3EE',
+    postColor: '#D946EF',
+    awningPairs: [
+      ['#D946EF', '#18181B'],
+      ['#06B6D4', '#27272A'],
+    ],
+    butcherShirt: '#18181B',
+    butcherApron: '#E879F9',
+  },
+  {
+    id: 'subterranean',
+    skyTop: '#0C0A09',
+    skyMid: '#292524',
+    skyLow: '#1C1917',
+    skyBottom: '#0C0A09',
+    sunGlow: 'rgba(45, 212, 191, 0.55)',
+    sidewalkA: '#57534E',
+    sidewalkB: '#44403C',
+    roadA: '#292524',
+    roadB: '#1C1917',
+    tileLine: 'rgba(45, 212, 191, 0.28)',
+    cobbleHighlight: 'rgba(167, 139, 250, 0.18)',
+    curbA: '#2DD4BF',
+    curbB: '#A855F7',
+    counterSide: '#292524',
+    counterFront: '#44403C',
+    counterTop: '#57534E',
+    counterTopVegan: '#0F766E',
+    counterStroke: '#14B8A6',
+    postColor: '#57534E',
+    awningPairs: [
+      ['#0F766E', '#99F6E4'],
+      ['#6D28D9', '#DDD6FE'],
+    ],
+    butcherShirt: '#44403C',
+    butcherApron: '#CCFBF1',
+  },
+  {
+    id: 'paradise',
+    skyTop: '#38BDF8',
+    skyMid: '#BAE6FD',
+    skyLow: '#FEF9C3',
+    skyBottom: '#FDE68A',
+    sunGlow: 'rgba(255, 255, 255, 0.96)',
+    sidewalkA: '#FFFFFF',
+    sidewalkB: '#F0F9FF',
+    roadA: '#FEF9C3',
+    roadB: '#FEF08A',
+    tileLine: 'rgba(234, 179, 8, 0.32)',
+    cobbleHighlight: 'rgba(255, 255, 255, 0.65)',
+    curbA: '#FACC15',
+    curbB: '#FFFFFF',
+    counterSide: '#FDE047',
+    counterFront: '#FFFFFF',
+    counterTop: '#FEF9C3',
+    counterTopVegan: '#DCFCE7',
+    counterStroke: '#CA8A04',
+    postColor: '#EAB308',
+    awningPairs: [
+      ['#FACC15', '#FFFFFF'],
+      ['#38BDF8', '#FFFFFF'],
+    ],
+    butcherShirt: '#38BDF8',
+    butcherApron: '#FFFFFF',
+  },
+  {
+    id: 'hell',
+    skyTop: '#1F0404',
+    skyMid: '#7F1D1D',
+    skyLow: '#450A0A',
+    skyBottom: '#1C0505',
+    sunGlow: 'rgba(249, 115, 22, 0.9)',
+    sidewalkA: '#3B0A0A',
+    sidewalkB: '#2A0707',
+    roadA: '#1C1917',
+    roadB: '#291515',
+    tileLine: 'rgba(249, 115, 22, 0.5)',
+    cobbleHighlight: 'rgba(239, 68, 68, 0.24)',
+    curbA: '#F97316',
+    curbB: '#DC2626',
+    counterSide: '#1C1917',
+    counterFront: '#450A0A',
+    counterTop: '#7F1D1D',
+    counterTopVegan: '#166534',
+    counterStroke: '#F97316',
+    postColor: '#991B1B',
+    awningPairs: [
+      ['#DC2626', '#F97316'],
+      ['#1C1917', '#FACC15'],
+    ],
+    butcherShirt: '#991B1B',
+    butcherApron: '#FDBA74',
+  },
 ];
 
 function getThemePalette(themeIndex: number): ThemePalette {
@@ -607,19 +888,65 @@ function drawStreetAndBackground(
   ctx.fillStyle = skyGrad;
   ctx.fillRect(0, 0, viewW, viewH);
 
-  // Twinkling winter stars in Christmas theme
-  if (theme.id === 'christmas' && topDownBlend < 0.85) {
-    ctx.save();
-    for (let i = 0; i < 18; i++) {
-      const sx = ((i * 97 + 31) % 100) * 0.01 * viewW;
-      const sy = ((i * 53 + 11) % 24) * 0.01 * viewH;
-      const alpha = 0.4 + 0.5 * Math.abs(Math.sin(elapsedSeconds * 2.5 + i));
-      ctx.fillStyle = `rgba(255, 255, 220, ${alpha})`;
-      ctx.beginPath();
-      ctx.arc(sx, sy, (i % 2 === 0 ? 1.8 : 1.1), 0, Math.PI * 2);
-      ctx.fill();
+  // Twinkling stars in Christmas, Lunar, Halloween; Aurora Borealis in Chukotka; Underwater sunbeams
+  if (topDownBlend < 0.85) {
+    if (theme.id === 'christmas' || theme.id === 'lunar' || theme.id === 'halloween') {
+      ctx.save();
+      const starCount = theme.id === 'lunar' ? 32 : 18;
+      for (let i = 0; i < starCount; i++) {
+        const sx = ((i * 97 + 31) % 100) * 0.01 * viewW;
+        const sy = ((i * 53 + 11) % 26) * 0.01 * viewH;
+        const alpha = 0.4 + 0.5 * Math.abs(Math.sin(elapsedSeconds * 2.5 + i));
+        ctx.fillStyle =
+          theme.id === 'halloween'
+            ? `rgba(253, 186, 116, ${alpha})`
+            : `rgba(255, 255, 235, ${alpha})`;
+        ctx.beginPath();
+        ctx.arc(sx, sy, i % 2 === 0 ? 1.8 : 1.1, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.restore();
+    } else if (theme.id === 'chukotka') {
+      // Shimmering Aurora Borealis ribbons
+      ctx.save();
+      for (let r = 0; r < 2; r++) {
+        const waveY = viewH * (0.09 + r * 0.05);
+        const auroraGrad = ctx.createLinearGradient(0, waveY - 26, viewW, waveY + 26);
+        auroraGrad.addColorStop(0, 'rgba(52, 211, 153, 0)');
+        auroraGrad.addColorStop(0.35, r === 0 ? 'rgba(52, 211, 153, 0.45)' : 'rgba(167, 139, 250, 0.4)');
+        auroraGrad.addColorStop(0.65, 'rgba(34, 211, 238, 0.45)');
+        auroraGrad.addColorStop(1, 'rgba(52, 211, 153, 0)');
+        ctx.strokeStyle = auroraGrad;
+        ctx.lineWidth = 18;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        for (let px = 0; px <= viewW; px += 24) {
+          const py = waveY + Math.sin(px * 0.018 + elapsedSeconds * 1.4 + r * 2) * 14;
+          if (px === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.stroke();
+      }
+      ctx.restore();
+    } else if (theme.id === 'underwater') {
+      // Shimmering underwater caustic light shafts
+      ctx.save();
+      for (let r = 0; r < 4; r++) {
+        const rx = viewW * (0.14 + r * 0.24) + Math.sin(elapsedSeconds * 0.9 + r) * 18;
+        const rayGrad = ctx.createLinearGradient(rx, 0, rx + 35, viewH * 0.42);
+        rayGrad.addColorStop(0, 'rgba(165, 243, 252, 0.28)');
+        rayGrad.addColorStop(1, 'rgba(165, 243, 252, 0)');
+        ctx.fillStyle = rayGrad;
+        ctx.beginPath();
+        ctx.moveTo(rx - 14, 0);
+        ctx.lineTo(rx + 18, 0);
+        ctx.lineTo(rx + 65, viewH * 0.42);
+        ctx.lineTo(rx - 30, viewH * 0.42);
+        ctx.closePath();
+        ctx.fill();
+      }
+      ctx.restore();
     }
-    ctx.restore();
   }
 
   // Draw street & sidewalks as horizontal strips from far to near
@@ -659,13 +986,26 @@ function drawStreetAndBackground(
     ctx.lineTo(rRightNear.sx, rRightNear.sy);
     ctx.stroke();
 
-    // Alternating tiles or supermarket glossy floor lanes
-    if (theme.id === 'supermarket') {
+    // Alternating tiles or theme-specific road lanes (supermarket glossy, underground neon, hell magma, paradise gold)
+    if (
+      theme.id === 'supermarket' ||
+      theme.id === 'underground' ||
+      theme.id === 'paradise' ||
+      theme.id === 'hell'
+    ) {
+      const laneColor =
+        theme.id === 'underground'
+          ? 'rgba(34, 211, 238, 0.35)'
+          : theme.id === 'paradise'
+            ? 'rgba(250, 204, 21, 0.35)'
+            : theme.id === 'hell'
+              ? 'rgba(249, 115, 22, 0.45)'
+              : 'rgba(16, 185, 129, 0.26)';
       const mL1 = projectWorld(-44, zNext, 0, hero.z, viewW, viewH, topDownBlend);
       const mR1 = projectWorld(-40, zNext, 0, hero.z, viewW, viewH, topDownBlend);
       const mR2 = projectWorld(-40, z, 0, hero.z, viewW, viewH, topDownBlend);
       const mL2 = projectWorld(-44, z, 0, hero.z, viewW, viewH, topDownBlend);
-      ctx.fillStyle = 'rgba(16, 185, 129, 0.26)';
+      ctx.fillStyle = laneColor;
       drawPolygon(ctx, [mL1, mR1, mR2, mL2]);
       ctx.fill();
 
@@ -855,6 +1195,278 @@ function drawStreetAndBackground(
       ctx.beginPath();
       ctx.arc(viewW * 0.5, hy - 135, 7, 0, Math.PI * 2);
       ctx.fill();
+    } else if (theme.id === 'african') {
+      // Giant Savanna Sun + Flat-topped Acacia Trees + Clay Rondavel Huts
+      ctx.fillStyle = '#FDE047';
+      ctx.beginPath();
+      ctx.arc(viewW * 0.5, hy - 74, 34, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = '#92400E';
+      ctx.fillRect(0, hy - 54, viewW * 0.28, 72);
+      ctx.fillRect(viewW * 0.72, hy - 58, viewW * 0.28, 76);
+      ctx.fillStyle = '#D97706';
+      ctx.beginPath();
+      ctx.moveTo(0, hy - 54);
+      ctx.lineTo(viewW * 0.14, hy - 86);
+      ctx.lineTo(viewW * 0.3, hy - 54);
+      ctx.closePath();
+      ctx.fill();
+      ctx.beginPath();
+      ctx.moveTo(viewW, hy - 58);
+      ctx.lineTo(viewW * 0.86, hy - 90);
+      ctx.lineTo(viewW * 0.7, hy - 58);
+      ctx.closePath();
+      ctx.fill();
+      // Iconic Acacia Silhouettes
+      ctx.fillStyle = '#451A03';
+      ctx.fillRect(viewW * 0.36, hy - 76, 6, 80);
+      ctx.fillRect(viewW * 0.63, hy - 84, 6, 88);
+      ctx.fillStyle = '#166534';
+      ctx.beginPath();
+      ctx.ellipse(viewW * 0.36 + 3, hy - 80, 32, 9, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.ellipse(viewW * 0.63 + 3, hy - 88, 36, 10, 0, 0, Math.PI * 2);
+      ctx.fill();
+    } else if (theme.id === 'chukotka') {
+      // Snowy Chukotka Yaranga / Igloo domes & icy mountain ridge
+      ctx.fillStyle = '#94A3B8';
+      ctx.beginPath();
+      ctx.moveTo(0, hy + 18);
+      ctx.lineTo(viewW * 0.22, hy - 86);
+      ctx.lineTo(viewW * 0.44, hy - 42);
+      ctx.lineTo(viewW * 0.66, hy - 92);
+      ctx.lineTo(viewW, hy - 40);
+      ctx.lineTo(viewW, hy + 18);
+      ctx.closePath();
+      ctx.fill();
+      // Snowy Yaranga tent & Igloo domes
+      ctx.fillStyle = '#E0F2FE';
+      ctx.beginPath();
+      ctx.arc(viewW * 0.2, hy - 14, 38, Math.PI, 0);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(viewW * 0.8, hy - 14, 42, Math.PI, 0);
+      ctx.fill();
+      ctx.fillStyle = '#B45309';
+      ctx.beginPath();
+      ctx.moveTo(viewW * 0.42, hy + 6);
+      ctx.lineTo(viewW * 0.5, hy - 52);
+      ctx.lineTo(viewW * 0.58, hy + 6);
+      ctx.closePath();
+      ctx.fill();
+    } else if (theme.id === 'lunar') {
+      // Blue-Green Earth rising over Moon craters & sleek white lunar biodomes
+      ctx.fillStyle = '#1D4ED8';
+      ctx.beginPath();
+      ctx.arc(viewW * 0.5, hy - 88, 34, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = '#22C55E';
+      ctx.beginPath();
+      ctx.ellipse(viewW * 0.48, hy - 94, 14, 9, 0.3, 0, Math.PI * 2);
+      ctx.ellipse(viewW * 0.54, hy - 80, 10, 7, -0.4, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,0.6)';
+      ctx.beginPath();
+      ctx.ellipse(viewW * 0.46, hy - 78, 12, 3.5, 0.1, 0, Math.PI * 2);
+      ctx.fill();
+      // Lunar glass domes
+      ctx.fillStyle = 'rgba(56, 189, 248, 0.38)';
+      ctx.strokeStyle = '#E2E8F0';
+      ctx.lineWidth = 2;
+      for (const dx of [viewW * 0.2, viewW * 0.8]) {
+        ctx.beginPath();
+        ctx.arc(dx, hy - 10, 36, Math.PI, 0);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+      }
+    } else if (theme.id === 'mars') {
+      // Red Martian canyon mesas, twin moons Phobos/Deimos, and orange biodomes
+      ctx.fillStyle = '#FDBA74';
+      ctx.beginPath();
+      ctx.arc(viewW * 0.32, hy - 106, 12, 0, Math.PI * 2);
+      ctx.arc(viewW * 0.68, hy - 94, 7, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = '#9A3412';
+      ctx.beginPath();
+      ctx.moveTo(0, hy + 18);
+      ctx.lineTo(0, hy - 74);
+      ctx.lineTo(viewW * 0.26, hy - 74);
+      ctx.lineTo(viewW * 0.38, hy + 18);
+      ctx.closePath();
+      ctx.fill();
+      ctx.beginPath();
+      ctx.moveTo(viewW, hy + 18);
+      ctx.lineTo(viewW, hy - 82);
+      ctx.lineTo(viewW * 0.72, hy - 82);
+      ctx.lineTo(viewW * 0.62, hy + 18);
+      ctx.closePath();
+      ctx.fill();
+      // Martian Geodesic Dome
+      ctx.fillStyle = 'rgba(254, 215, 170, 0.35)';
+      ctx.strokeStyle = '#F97316';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(viewW * 0.5, hy - 12, 34, Math.PI, 0);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+    } else if (theme.id === 'underwater') {
+      // Sunken Atlantis Arch + Vibrant Coral Reefs
+      ctx.fillStyle = '#0F766E';
+      ctx.fillRect(viewW * 0.35, hy - 94, 12, 105);
+      ctx.fillRect(viewW * 0.65 - 12, hy - 94, 12, 105);
+      ctx.fillRect(viewW * 0.31, hy - 102, viewW * 0.38, 14);
+      const corals: Array<[number, number, string]> = [
+        [viewW * 0.14, 58, '#F472B6'],
+        [viewW * 0.25, 42, '#FB923C'],
+        [viewW * 0.76, 54, '#A855F7'],
+        [viewW * 0.88, 62, '#FACC15'],
+      ];
+      for (const [cx, ch, col] of corals) {
+        ctx.strokeStyle = col;
+        ctx.lineWidth = 6;
+        ctx.lineCap = 'round';
+        ctx.beginPath();
+        ctx.moveTo(cx, hy + 10);
+        ctx.lineTo(cx, hy - ch);
+        ctx.moveTo(cx, hy - ch * 0.55);
+        ctx.lineTo(cx - 14, hy - ch * 0.85);
+        ctx.moveTo(cx, hy - ch * 0.4);
+        ctx.lineTo(cx + 14, hy - ch * 0.75);
+        ctx.stroke();
+      }
+    } else if (theme.id === 'halloween') {
+      // Huge Orange Harvest Moon + Gothic Haunted Mansion + Jack-o'-lantern glow
+      ctx.fillStyle = '#FB923C';
+      ctx.beginPath();
+      ctx.arc(viewW * 0.5, hy - 82, 36, 0, Math.PI * 2);
+      ctx.fill();
+      // Flying bats
+      ctx.fillStyle = '#0F0720';
+      for (const [bx, by] of [
+        [viewW * 0.42, hy - 95],
+        [viewW * 0.58, hy - 88],
+        [viewW * 0.5, hy - 110],
+      ]) {
+        ctx.beginPath();
+        ctx.moveTo(bx - 10, by);
+        ctx.quadraticCurveTo(bx - 4, by - 6, bx, by);
+        ctx.quadraticCurveTo(bx + 4, by - 6, bx + 10, by);
+        ctx.stroke();
+      }
+      // Haunted Gothic Spires
+      ctx.fillStyle = '#1E1B4B';
+      ctx.fillRect(0, hy - 68, viewW * 0.32, 84);
+      ctx.fillRect(viewW * 0.68, hy - 74, viewW * 0.32, 90);
+      ctx.beginPath();
+      ctx.moveTo(viewW * 0.14, hy - 68);
+      ctx.lineTo(viewW * 0.22, hy - 128);
+      ctx.lineTo(viewW * 0.3, hy - 68);
+      ctx.closePath();
+      ctx.fill();
+      ctx.beginPath();
+      ctx.moveTo(viewW * 0.7, hy - 74);
+      ctx.lineTo(viewW * 0.78, hy - 134);
+      ctx.lineTo(viewW * 0.86, hy - 74);
+      ctx.closePath();
+      ctx.fill();
+    } else if (theme.id === 'underground') {
+      // Gritty Neon Cyber-Subway Tunnel Arch & glowing billboards
+      ctx.fillStyle = '#18181B';
+      ctx.fillRect(0, 0, viewW, hy - 44);
+      ctx.strokeStyle = '#D946EF';
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      ctx.arc(viewW * 0.5, hy + 16, viewW * 0.46, Math.PI, 0);
+      ctx.stroke();
+      ctx.strokeStyle = '#22D3EE';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.arc(viewW * 0.5, hy + 16, viewW * 0.36, Math.PI, 0);
+      ctx.stroke();
+      ctx.fillStyle = '#09090B';
+      ctx.strokeStyle = '#22D3EE';
+      ctx.lineWidth = 2;
+      ctx.fillRect(viewW * 0.34, hy - 96, viewW * 0.32, 26);
+      ctx.strokeRect(viewW * 0.34, hy - 96, viewW * 0.32, 26);
+    } else if (theme.id === 'subterranean') {
+      // Deep Cavern Roof + Hanging Stalactites + Giant Glowing Crystals
+      ctx.fillStyle = '#1C1917';
+      ctx.fillRect(0, 0, viewW, hy - 48);
+      // Stalactites
+      ctx.fillStyle = '#292524';
+      for (let i = 0; i < 8; i++) {
+        const sx = (i / 7) * viewW;
+        const len = 28 + (i % 3) * 18;
+        ctx.beginPath();
+        ctx.moveTo(sx - 18, hy - 54);
+        ctx.lineTo(sx, hy - 54 + len);
+        ctx.lineTo(sx + 18, hy - 54);
+        ctx.closePath();
+        ctx.fill();
+      }
+      // Glowing Amethyst & Emerald Crystal Clusters
+      const crystals: Array<[number, number, string]> = [
+        [viewW * 0.16, 76, '#2DD4BF'],
+        [viewW * 0.24, 52, '#A855F7'],
+        [viewW * 0.78, 82, '#A855F7'],
+        [viewW * 0.86, 56, '#2DD4BF'],
+      ];
+      for (const [cx, ch, col] of crystals) {
+        ctx.fillStyle = col;
+        ctx.beginPath();
+        ctx.moveTo(cx - 12, hy + 12);
+        ctx.lineTo(cx, hy - ch);
+        ctx.lineTo(cx + 12, hy + 12);
+        ctx.closePath();
+        ctx.fill();
+      }
+    } else if (theme.id === 'paradise') {
+      // Radiant Golden Sun + Fluffy White Clouds + Pearly Gate Pillars
+      ctx.fillStyle = '#FFFFFF';
+      for (const [cx, cy, r] of [
+        [viewW * 0.16, hy - 32, 34],
+        [viewW * 0.28, hy - 22, 28],
+        [viewW * 0.72, hy - 24, 28],
+        [viewW * 0.84, hy - 34, 36],
+      ]) {
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      // Golden Pearly Gates Arch
+      ctx.strokeStyle = '#FACC15';
+      ctx.lineWidth = 6;
+      ctx.beginPath();
+      ctx.arc(viewW * 0.5, hy - 68, 44, Math.PI, 0);
+      ctx.stroke();
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(viewW * 0.38, hy - 68, 12, 76);
+      ctx.fillRect(viewW * 0.62 - 12, hy - 68, 12, 76);
+    } else if (theme.id === 'hell') {
+      // Jagged Obsidian Peaks + Glowing Molten Lava Volcano
+      ctx.fillStyle = '#450A0A';
+      ctx.beginPath();
+      ctx.moveTo(0, hy + 18);
+      ctx.lineTo(viewW * 0.18, hy - 96);
+      ctx.lineTo(viewW * 0.34, hy - 38);
+      ctx.lineTo(viewW * 0.5, hy - 114);
+      ctx.lineTo(viewW * 0.66, hy - 42);
+      ctx.lineTo(viewW * 0.84, hy - 104);
+      ctx.lineTo(viewW, hy + 18);
+      ctx.closePath();
+      ctx.fill();
+      // Glowing Lava River cascading down central volcano
+      ctx.fillStyle = '#F97316';
+      ctx.beginPath();
+      ctx.moveTo(viewW * 0.47, hy - 114);
+      ctx.lineTo(viewW * 0.53, hy - 114);
+      ctx.lineTo(viewW * 0.56, hy + 12);
+      ctx.lineTo(viewW * 0.44, hy + 12);
+      ctx.closePath();
+      ctx.fill();
     } else {
       // European gable roofs & clock tower
       ctx.fillStyle = '#8B6852';
@@ -922,8 +1534,19 @@ function drawStall(
   drawPolygon(ctx, [b1, b2, b3, b4]);
   ctx.fill();
 
-  // Inner street-facing side wall of counter (glass refrigerated display in Supermarket!)
-  ctx.fillStyle = theme.id === 'supermarket' ? '#BAE6FD' : theme.counterSide;
+  // Inner street-facing side wall of counter (glass/ice/titanium/neon/lava accents!)
+  ctx.fillStyle =
+    theme.id === 'supermarket'
+      ? '#BAE6FD'
+      : theme.id === 'chukotka'
+        ? '#7DD3FC'
+        : theme.id === 'paradise'
+          ? '#FEF08A'
+          : theme.id === 'hell'
+            ? '#EA580C'
+            : theme.id === 'underground'
+              ? '#06B6D4'
+              : theme.counterSide;
   if (stall.side === 'left') {
     drawPolygon(ctx, [t2, t3, b3, b2]);
   } else {
@@ -1284,6 +1907,94 @@ function drawBanner(
       ctx.globalAlpha = (1 - topDownBlend * 1.1) * twinkle;
       ctx.beginPath();
       ctx.arc(x, y + 4 * pL.scale, 4.5 * pL.scale, 0, Math.PI * 2);
+      ctx.fill();
+    } else if (theme.id === 'african') {
+      // Kente tribal diamond flags
+      const afroColors = ['#FACC15', '#16A34A', '#DC2626', '#EA580C'];
+      ctx.fillStyle = afroColors[i % afroColors.length];
+      ctx.beginPath();
+      ctx.moveTo(x, y);
+      ctx.lineTo(x + 7 * pL.scale, y + 10 * pL.scale);
+      ctx.lineTo(x + sway * 0.4, y + 20 * pL.scale);
+      ctx.lineTo(x - 7 * pL.scale, y + 10 * pL.scale);
+      ctx.closePath();
+      ctx.fill();
+    } else if (theme.id === 'chukotka') {
+      // Glistening Arctic icicles
+      ctx.fillStyle = i % 2 === 0 ? '#E0F2FE' : '#7DD3FC';
+      ctx.beginPath();
+      ctx.moveTo(x - 4 * pL.scale, y);
+      ctx.lineTo(x + 4 * pL.scale, y);
+      ctx.lineTo(x, y + 19 * pL.scale);
+      ctx.closePath();
+      ctx.fill();
+    } else if (theme.id === 'lunar' || theme.id === 'mars') {
+      // Glowing orbital solar beacon nodes
+      ctx.fillStyle = theme.id === 'lunar' ? '#38BDF8' : '#FB923C';
+      ctx.fillRect(x - 8 * pL.scale, y + 2 * pL.scale, 16 * pL.scale, 6 * pL.scale);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.beginPath();
+      ctx.arc(x, y + 12 * pL.scale, 3 * pL.scale, 0, Math.PI * 2);
+      ctx.fill();
+    } else if (theme.id === 'underwater') {
+      // Bioluminescent jellyfish & ocean pearls
+      ctx.fillStyle = i % 2 === 0 ? '#F472B6' : '#22D3EE';
+      ctx.beginPath();
+      ctx.arc(x + sway * 0.4, y + 8 * pL.scale, 6.5 * pL.scale, Math.PI, 0);
+      ctx.fill();
+      ctx.strokeStyle = '#A5F3FC';
+      ctx.lineWidth = Math.max(1, pL.scale);
+      ctx.beginPath();
+      ctx.moveTo(x - 3 * pL.scale + sway * 0.4, y + 8 * pL.scale);
+      ctx.lineTo(x - 4 * pL.scale + sway, y + 19 * pL.scale);
+      ctx.moveTo(x + 3 * pL.scale + sway * 0.4, y + 8 * pL.scale);
+      ctx.lineTo(x + 4 * pL.scale + sway, y + 19 * pL.scale);
+      ctx.stroke();
+    } else if (theme.id === 'halloween') {
+      // Glowing Jack-o'-lantern pumpkins & cute ghosts
+      if (i % 2 === 0) {
+        ctx.fillStyle = '#F97316';
+        ctx.beginPath();
+        ctx.arc(x + sway * 0.4, y + 9 * pL.scale, 7 * pL.scale, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = '#FEF08A';
+        ctx.fillRect(x - 3 * pL.scale + sway * 0.4, y + 7 * pL.scale, 2 * pL.scale, 2 * pL.scale);
+        ctx.fillRect(x + 1 * pL.scale + sway * 0.4, y + 7 * pL.scale, 2 * pL.scale, 2 * pL.scale);
+      } else {
+        ctx.fillStyle = '#F8FAFC';
+        ctx.beginPath();
+        ctx.arc(x + sway * 0.4, y + 8 * pL.scale, 6 * pL.scale, Math.PI, 0);
+        ctx.lineTo(x + 6 * pL.scale + sway * 0.4, y + 16 * pL.scale);
+        ctx.lineTo(x - 6 * pL.scale + sway * 0.4, y + 16 * pL.scale);
+        ctx.closePath();
+        ctx.fill();
+      }
+    } else if (theme.id === 'underground') {
+      // Flashing neon magenta/cyan club bars
+      ctx.fillStyle = i % 2 === 0 ? '#D946EF' : '#22D3EE';
+      ctx.fillRect(x - 8 * pL.scale, y + 2 * pL.scale, 16 * pL.scale, 8 * pL.scale);
+    } else if (theme.id === 'subterranean') {
+      // Glowing crystal cave lanterns
+      ctx.fillStyle = i % 2 === 0 ? '#2DD4BF' : '#C084FC';
+      ctx.beginPath();
+      ctx.moveTo(x, y + 1 * pL.scale);
+      ctx.lineTo(x + 5 * pL.scale, y + 9 * pL.scale);
+      ctx.lineTo(x, y + 19 * pL.scale);
+      ctx.lineTo(x - 5 * pL.scale, y + 9 * pL.scale);
+      ctx.closePath();
+      ctx.fill();
+    } else if (theme.id === 'paradise') {
+      // Floating golden halos
+      ctx.strokeStyle = '#FACC15';
+      ctx.lineWidth = Math.max(1.5, 2.5 * pL.scale);
+      ctx.beginPath();
+      ctx.ellipse(x, y + 8 * pL.scale, 8 * pL.scale, 3.5 * pL.scale, 0, 0, Math.PI * 2);
+      ctx.stroke();
+    } else if (theme.id === 'hell') {
+      // Glowing molten fireballs
+      ctx.fillStyle = i % 2 === 0 ? '#F97316' : '#FACC15';
+      ctx.beginPath();
+      ctx.arc(x, y + 9 * pL.scale, 6 * pL.scale, 0, Math.PI * 2);
       ctx.fill();
     } else {
       // Classic European pennants
@@ -2437,17 +3148,37 @@ export function renderGameWorld(
   drawMagicBeams(ctx, world, viewW, viewH);
   drawParticlesAndTexts(ctx, world, viewW, viewH);
 
-  // Ambient regional weather (sakura petals in Japan, snowflakes in Christmas, lantern embers in China)
+  // Ambient regional & themed atmospheric particles
   const activeTheme = getThemePalette(world.themeIndex).id;
-  if (activeTheme === 'christmas' || activeTheme === 'japanese' || activeTheme === 'chinese') {
+  if (
+    activeTheme === 'christmas' ||
+    activeTheme === 'japanese' ||
+    activeTheme === 'chinese' ||
+    activeTheme === 'chukotka' ||
+    activeTheme === 'lunar' ||
+    activeTheme === 'mars' ||
+    activeTheme === 'underwater' ||
+    activeTheme === 'halloween' ||
+    activeTheme === 'underground' ||
+    activeTheme === 'subterranean' ||
+    activeTheme === 'paradise' ||
+    activeTheme === 'hell'
+  ) {
     ctx.save();
     const count = 24;
     for (let i = 0; i < count; i++) {
-      const speedY = activeTheme === 'christmas' ? 52 : 34;
-      const fx = ((i * 73 + world.elapsedSeconds * (activeTheme === 'japanese' ? 28 : 14) + Math.sin(world.elapsedSeconds * 1.5 + i) * 18) % viewW + viewW) % viewW;
+      const speedY = activeTheme === 'christmas' || activeTheme === 'chukotka' ? 52 : 34;
+      const fx =
+        ((i * 73 +
+          world.elapsedSeconds * (activeTheme === 'japanese' || activeTheme === 'mars' ? 28 : 14) +
+          Math.sin(world.elapsedSeconds * 1.5 + i) * 18) %
+          viewW +
+          viewW) %
+        viewW;
       const fy = ((i * 61 + world.elapsedSeconds * speedY) % viewH + viewH) % viewH;
-      if (activeTheme === 'christmas') {
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.78)';
+      if (activeTheme === 'christmas' || activeTheme === 'chukotka') {
+        ctx.fillStyle =
+          activeTheme === 'chukotka' ? 'rgba(224, 242, 254, 0.82)' : 'rgba(255, 255, 255, 0.78)';
         ctx.beginPath();
         ctx.arc(fx, fy, i % 3 === 0 ? 3.2 : 2, 0, Math.PI * 2);
         ctx.fill();
@@ -2455,6 +3186,45 @@ export function renderGameWorld(
         ctx.fillStyle = 'rgba(249, 168, 212, 0.8)';
         ctx.beginPath();
         ctx.ellipse(fx, fy, 4, 2.2, world.elapsedSeconds * 2 + i, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (activeTheme === 'underwater') {
+        ctx.strokeStyle = 'rgba(165, 243, 252, 0.72)';
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.arc(fx, viewH - fy, i % 3 === 0 ? 4.2 : 2.6, 0, Math.PI * 2);
+        ctx.stroke();
+      } else if (activeTheme === 'lunar') {
+        ctx.fillStyle = 'rgba(226, 232, 240, 0.55)';
+        ctx.beginPath();
+        ctx.arc(fx, viewH - fy, 1.9, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (activeTheme === 'mars') {
+        ctx.fillStyle = 'rgba(253, 186, 116, 0.45)';
+        ctx.beginPath();
+        ctx.arc(fx, fy, 2.2, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (activeTheme === 'halloween') {
+        ctx.fillStyle = i % 2 === 0 ? 'rgba(249, 115, 22, 0.6)' : 'rgba(192, 132, 252, 0.55)';
+        ctx.beginPath();
+        ctx.arc(fx, viewH - fy, 2.4, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (activeTheme === 'underground') {
+        ctx.fillStyle = i % 2 === 0 ? 'rgba(217, 70, 239, 0.55)' : 'rgba(34, 211, 238, 0.55)';
+        ctx.fillRect(fx, fy, 3.5, 3.5);
+      } else if (activeTheme === 'subterranean') {
+        ctx.fillStyle = i % 2 === 0 ? 'rgba(45, 212, 191, 0.6)' : 'rgba(192, 132, 252, 0.6)';
+        ctx.beginPath();
+        ctx.arc(fx, viewH - fy, 2.3, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (activeTheme === 'paradise') {
+        ctx.fillStyle = i % 2 === 0 ? 'rgba(250, 204, 21, 0.65)' : 'rgba(255, 255, 255, 0.72)';
+        ctx.beginPath();
+        ctx.arc(fx, viewH - fy, 2.5, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (activeTheme === 'hell') {
+        ctx.fillStyle = i % 2 === 0 ? 'rgba(249, 115, 22, 0.75)' : 'rgba(250, 204, 21, 0.6)';
+        ctx.beginPath();
+        ctx.arc(fx, viewH - fy, 2.4, 0, Math.PI * 2);
         ctx.fill();
       } else {
         ctx.fillStyle = 'rgba(253, 224, 71, 0.45)';

@@ -1078,19 +1078,23 @@ export function updateWorld(world: GameWorld, rawDt: number): void {
     }
   }
 
-  // Check Vegan Rank Badges & Regional Street Theme every 100,000 points!
-  const targetTier = Math.min(7, Math.floor(world.score / 100_000));
-  if (targetTier > world.badgeLevel) {
-    world.badgeLevel = targetTier;
-    world.themeIndex = targetTier;
-    world.badgeToastTimer = 4.4;
+  // Check Vegan Rank Badges (1..7) & Regional/World Street Themes (0..17) every 100,000 points!
+  const rawTier = Math.floor(world.score / 100_000);
+  const targetBadge = Math.min(7, rawTier);
+  const targetTheme = Math.min(17, rawTier);
+  if (targetTheme > world.themeIndex || targetBadge > world.badgeLevel) {
+    if (targetBadge > world.badgeLevel) {
+      world.badgeLevel = targetBadge;
+      world.badgeToastTimer = 4.4;
+    }
+    world.themeIndex = targetTheme;
     soundEngine.playPowerup();
     spawnMagicBurst(world, hero.x, hero.z, 54, 28, true, ['#FDE047', '#4ADE80', '#38BDF8', '#FFFFFF']);
     world.floatingTexts.push({
       x: hero.x,
       z: hero.z,
       y: 96,
-      text: t.themes[targetTier],
+      text: t.themes[targetTheme],
       color: '#FDE047',
       life: 1.8,
       maxLife: 1.8,

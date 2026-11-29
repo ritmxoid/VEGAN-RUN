@@ -12,7 +12,17 @@ export type StreetThemeId =
   | 'japanese'
   | 'latin'
   | 'supermarket'
-  | 'christmas';
+  | 'christmas'
+  | 'african'
+  | 'chukotka'
+  | 'lunar'
+  | 'mars'
+  | 'underwater'
+  | 'halloween'
+  | 'underground'
+  | 'subterranean'
+  | 'paradise'
+  | 'hell';
 
 export type MeatKind = 'ham' | 'kielbasa' | 'sausages' | 'chicken' | 'steak';
 
