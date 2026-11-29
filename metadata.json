@@ -1,0 +1,8 @@
+{
+  "name": "VEGAN RUN: GREEN MAGIC",
+  "description": "Весёлая мобильная аркада-раннер: превращай мясные лавки в фрукты, овощи и цветы волшебной палочкой и убегай от разъярённых продавцов с дубинками-костями.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

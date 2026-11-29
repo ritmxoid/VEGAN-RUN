@@ -1,0 +1,142 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global safety net: default deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Reusable primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Validation Blueprint: Private User Profile (PII isolated)
+    function isValidUserProfile(data, userId) {
+      return data.keys().hasAll(['uid', 'displayName', 'email', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'displayName', 'email', 'createdAt', 'updatedAt'])
+        && data.uid is string
+        && data.uid == userId
+        && data.uid == request.auth.uid
+        && data.displayName is string
+        && data.displayName.size() >= 1
+        && data.displayName.size() <= 30
+        && data.email is string
+        && data.email.size() >= 3
+        && data.email.size() <= 120
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Validation Blueprint: Public Leaderboard Entry (Zero PII)
+    function isValidLeaderboardEntry(data, playerId) {
+      return data.keys().hasAll([
+          'uid',
+          'displayName',
+          'bestScore',
+          'badgeLevel',
+          'stallsCleared',
+          'transformedCount',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'displayName',
+          'bestScore',
+          'badgeLevel',
+          'stallsCleared',
+          'transformedCount',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.uid is string
+        && data.uid == playerId
+        && data.uid == request.auth.uid
+        && data.displayName is string
+        && data.displayName.size() >= 1
+        && data.displayName.size() <= 30
+        && data.bestScore is int
+        && data.bestScore >= 0
+        && data.bestScore <= 100000000
+        && data.badgeLevel is int
+        && data.badgeLevel >= 0
+        && data.badgeLevel <= 7
+        && data.stallsCleared is int
+        && data.stallsCleared >= 0
+        && data.stallsCleared <= 1000000
+        && data.transformedCount is int
+        && data.transformedCount >= 0
+        && data.transformedCount <= 10000000
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // Private User Profiles (Owner-only PII)
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+      allow create: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProfile(incoming(), userId)
+        && incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'updatedAt'])
+        && incoming().uid == existing().uid
+        && incoming().email == existing().email
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time;
+      allow delete: if false;
+    }
+
+    // Public Leaderboard (Zero PII, owner-writable, bounded list queries)
+    match /leaderboard/{playerId} {
+      allow get: if isValidId(playerId);
+      allow list: if request.query.limit != null && request.query.limit <= 50;
+      allow create: if isValidId(playerId)
+        && isOwner(playerId)
+        && isValidLeaderboardEntry(incoming(), playerId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(playerId)
+        && isOwner(playerId)
+        && isValidLeaderboardEntry(incoming(), playerId)
+        && (
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'displayName',
+            'bestScore',
+            'badgeLevel',
+            'stallsCleared',
+            'transformedCount',
+            'updatedAt'
+          ])
+          && incoming().bestScore >= existing().bestScore
+          && incoming().uid == existing().uid
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+        );
+      allow delete: if isValidId(playerId) && isOwner(playerId);
+    }
+  }
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#14532D" />
+      <stop offset="65%" stop-color="#0B2918" />
+      <stop offset="100%" stop-color="#05140C" />
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.95" />
+      <stop offset="35%" stop-color="#4ADE80" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="leaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#86EFAC" />
+      <stop offset="100%" stop-color="#16A34A" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+  <circle cx="332" cy="176" r="145" fill="url(#glow)" />
+  <!-- Fresh Leaf -->
+  <path
+    d="M156 320 C128 242, 168 158, 252 138 C264 218, 224 294, 156 320 Z"
+    fill="url(#leaf)"
+    stroke="#052E16"
+    stroke-width="10"
+    stroke-linejoin="round"
+  />
+  <path d="M168 304 C194 252, 218 206, 240 162" stroke="#DCFCE7" stroke-width="8" stroke-linecap="round" />
+  <!-- Magic Wand -->
+  <path d="M170 378 L330 182" stroke="#78350F" stroke-width="24" stroke-linecap="round" />
+  <path d="M170 378 L330 182" stroke="#B45309" stroke-width="12" stroke-linecap="round" />
+  <!-- Glowing Star Tip -->
+  <path
+    d="M332 122 L346 162 L386 176 L346 190 L332 230 L318 190 L278 176 L318 162 Z"
+    fill="#FEF08A"
+    stroke="#22C55E"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <!-- Sparkles -->
+  <circle cx="240" cy="116" r="10" fill="#4ADE80" />
+  <circle cx="388" cy="252" r="9" fill="#FACC15" />
+  <circle cx="272" cy="340" r="8" fill="#86EFAC" />
+</svg>
