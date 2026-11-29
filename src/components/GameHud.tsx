@@ -1,4 +1,4 @@
-import { Camera, Globe, Heart, Pause, Play, Volume2, VolumeX } from 'lucide-react';
+import { Camera, Globe, Heart, Music, Pause, Play, Volume2, VolumeX } from 'lucide-react';
 import {
   LANGUAGES,
   LanguageCode,
@@ -15,9 +15,11 @@ interface GameHudProps {
   phase: GamePhase;
   language: LanguageCode;
   muted: boolean;
+  musicMuted: boolean;
   onChangeLanguage: (lang: LanguageCode) => void;
   onToggleCamera: () => void;
   onToggleMute: () => void;
+  onToggleMusicMute: () => void;
   onTogglePause: () => void;
 }
 
@@ -26,11 +28,14 @@ export function GameHud({
   phase,
   language,
   muted,
+  musicMuted,
   onChangeLanguage,
   onToggleCamera,
   onToggleMute,
+  onToggleMusicMute,
   onTogglePause,
 }: GameHudProps) {
+  const effectiveMusicMuted = muted || musicMuted;
   const isTopDown = hud.cameraMode === 'topdown';
   const t = TRANSLATIONS[language];
   const locale = getLocale(language);
@@ -84,6 +89,26 @@ export function GameHud({
               </>
             )}
           </div>
+
+          <button
+            type="button"
+            onClick={onToggleMusicMute}
+            aria-label={effectiveMusicMuted ? t.unmuteMusic : t.muteMusic}
+            title={effectiveMusicMuted ? t.unmuteMusic : t.muteMusic}
+            className={`pointer-events-auto relative mt-0.5 flex min-h-[38px] min-w-[38px] self-start items-center justify-center rounded-xl border border-white/15 backdrop-blur-sm transition-all active:scale-95 cursor-pointer ${
+              effectiveMusicMuted
+                ? 'bg-slate-950/35 text-slate-300/70 hover:bg-slate-950/55'
+                : 'bg-slate-950/45 text-emerald-300/90 hover:bg-slate-950/65'
+            }`}
+          >
+            <Music className="h-4 w-4" />
+            {effectiveMusicMuted && (
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute h-0.5 w-5 -rotate-45 rounded-full bg-rose-400/90"
+              />
+            )}
+          </button>
         </div>
 
         {/* Center: Score + Combo + Watermelon Flower Frenzy */}

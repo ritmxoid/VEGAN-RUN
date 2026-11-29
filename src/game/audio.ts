@@ -1,6 +1,10 @@
+import { LevelMusicSequencer } from './music';
+
 class SoundEngine {
   private ctx: AudioContext | null = null;
   private muted = false;
+  private musicMuted = false;
+  private music = new LevelMusicSequencer();
 
   private ensureContext(): AudioContext | null {
     if (this.muted) return null;
@@ -18,10 +22,26 @@ class SoundEngine {
 
   public setMuted(muted: boolean): void {
     this.muted = muted;
+    this.music.setMuted(this.muted || this.musicMuted);
   }
 
   public isMuted(): boolean {
     return this.muted;
+  }
+
+  public setMusicMuted(muted: boolean): void {
+    this.musicMuted = muted;
+    this.music.setMuted(this.muted || this.musicMuted);
+  }
+
+  public isMusicMuted(): boolean {
+    return this.musicMuted;
+  }
+
+  public syncMusic(playing: boolean, levelIndex: number, currentSpeed: number): void {
+    const effectiveMuted = this.muted || this.musicMuted;
+    const ctx = effectiveMuted || !playing ? this.ctx : this.ensureContext();
+    this.music.sync(ctx, playing, levelIndex, currentSpeed, effectiveMuted);
   }
 
   public unlock(): void {

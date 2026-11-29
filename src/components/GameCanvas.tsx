@@ -71,6 +71,11 @@ export function GameCanvas({
       }
 
       updateWorld(world, dt);
+      soundEngine.syncMusic(
+        world.phase === 'PLAYING' && !document.hidden,
+        Math.floor(world.score / 100_000),
+        world.currentSpeed
+      );
 
       const rect = canvas.getBoundingClientRect();
       renderGameWorld(ctx, world, rect.width, rect.height);
@@ -90,10 +95,19 @@ export function GameCanvas({
       rafId = requestAnimationFrame(tick);
     };
 
+    const handleVisibilityChange = () => {
+      if (document.hidden) {
+        soundEngine.syncMusic(false, 0, 95);
+      }
+    };
+    document.addEventListener('visibilitychange', handleVisibilityChange);
+
     rafId = requestAnimationFrame(tick);
 
     return () => {
       cancelAnimationFrame(rafId);
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
+      soundEngine.syncMusic(false, 0, 95);
       observer.disconnect();
     };
   }, [worldRef, onHudUpdate, onPhaseChange]);

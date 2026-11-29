@@ -42,6 +42,8 @@ export interface Translations {
   camera3DShort: string;
   mute: string;
   unmute: string;
+  muteMusic: string;
+  unmuteMusic: string;
   pause: string;
   resume: string;
   caughtSubtitle: string;
@@ -131,6 +133,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     camera3DShort: '3D',
     mute: 'Выключить звук',
     unmute: 'Включить звук',
+    muteMusic: 'Выключить мелодию',
+    unmuteMusic: 'Включить мелодию',
     pause: 'ПАУЗА',
     resume: 'ПРОДОЛЖИТЬ',
     caughtSubtitle: 'Погоня настигла',
@@ -235,6 +239,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     camera3DShort: '3D',
     mute: 'Mute',
     unmute: 'Unmute',
+    muteMusic: 'Mute music',
+    unmuteMusic: 'Unmute music',
     pause: 'PAUSED',
     resume: 'RESUME',
     caughtSubtitle: 'Caught by the mob',
@@ -339,6 +345,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     camera3DShort: '3D',
     mute: 'Silenciar',
     unmute: 'Activar sonido',
+    muteMusic: 'Silenciar música',
+    unmuteMusic: 'Activar música',
     pause: 'PAUSA',
     resume: 'CONTINUAR',
     caughtSubtitle: 'Te atraparon',
@@ -443,6 +451,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     camera3DShort: '3D',
     mute: '静音',
     unmute: '取消静音',
+    muteMusic: '关闭背景音乐',
+    unmuteMusic: '开启背景音乐',
     pause: '暂停',
     resume: '继续',
     caughtSubtitle: '被追上了',
@@ -547,6 +557,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     camera3DShort: '3D',
     mute: 'म्यूट',
     unmute: 'अनम्यूट',
+    muteMusic: 'संगीत बंद करें',
+    unmuteMusic: 'संगीत चालू करें',
     pause: 'रुका हुआ',
     resume: 'जारी रखें',
     caughtSubtitle: 'भीड़ ने पकड़ लिया',
@@ -651,6 +663,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     camera3DShort: '3D',
     mute: 'كتم الصوت',
     unmute: 'تشغيل الصوت',
+    muteMusic: 'كتم الموسيقى',
+    unmuteMusic: 'تشغيل الموسيقى',
     pause: 'إيقاف مؤقت',
     resume: 'متابعة',
     caughtSubtitle: 'أمسكوا بك',
@@ -755,6 +769,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     camera3DShort: '3D',
     mute: 'Silenciar',
     unmute: 'Ativar som',
+    muteMusic: 'Silenciar música',
+    unmuteMusic: 'Ativar música',
     pause: 'PAUSA',
     resume: 'CONTINUAR',
     caughtSubtitle: 'Pego pela multidão',
@@ -859,6 +875,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     camera3DShort: '3D',
     mute: 'Couper le son',
     unmute: 'Activer le son',
+    muteMusic: 'Couper la musique',
+    unmuteMusic: 'Activer la musique',
     pause: 'PAUSE',
     resume: 'CONTINUER',
     caughtSubtitle: 'Rattrapé par la foule',
@@ -963,6 +981,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     camera3DShort: '3D',
     mute: 'Stumm',
     unmute: 'Ton an',
+    muteMusic: 'Musik aus',
+    unmuteMusic: 'Musik an',
     pause: 'PAUSE',
     resume: 'WEITER',
     caughtSubtitle: 'Eingeholt',
@@ -1067,6 +1087,8 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     camera3DShort: '3D',
     mute: '消音',
     unmute: '音声オン',
+    muteMusic: 'BGMをオフ',
+    unmuteMusic: 'BGMをオン',
     pause: '一時停止',
     resume: '再開',
     caughtSubtitle: '追いつかれた！',

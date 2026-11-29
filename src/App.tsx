@@ -14,12 +14,27 @@ import { GamePhase, GameWorld, HudSnapshot } from './game/types';
 import { usePWAInstall } from './hooks/usePWAInstall';
 import { submitPlayerScore } from './services/leaderboard';
 
+const MUSIC_MUTE_KEY = 'vegan_run_music_muted_v1';
+
+function loadMusicMuted(): boolean {
+  try {
+    return localStorage.getItem(MUSIC_MUTE_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
 export default function App() {
   const [language, setLanguage] = useState<LanguageCode>(() => loadSavedLanguage());
   const worldRef = useRef<GameWorld>(createInitialWorld('chase', language));
   const [phase, setPhase] = useState<GamePhase>('TITLE_MENU');
   const [hud, setHud] = useState<HudSnapshot>(() => getHudSnapshot(worldRef.current));
   const [muted, setMuted] = useState(false);
+  const [musicMuted, setMusicMuted] = useState<boolean>(() => {
+    const initial = loadMusicMuted();
+    soundEngine.setMusicMuted(initial);
+    return initial;
+  });
   const { isInstalled } = usePWAInstall();
 
   const [currentUser, setCurrentUser] = useState<User | null>(null);
@@ -103,6 +118,20 @@ export default function App() {
     });
   }, []);
 
+  const handleToggleMusicMute = useCallback(() => {
+    soundEngine.unlock();
+    setMusicMuted((prev) => {
+      const next = !prev;
+      soundEngine.setMusicMuted(next);
+      try {
+        localStorage.setItem(MUSIC_MUTE_KEY, next ? '1' : '0');
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  }, []);
+
   const handleTogglePause = useCallback(() => {
     const world = worldRef.current;
     if (world.phase === 'PLAYING') {
@@ -157,9 +186,11 @@ export default function App() {
             phase={phase}
             language={language}
             muted={muted}
+            musicMuted={musicMuted}
             onChangeLanguage={handleChangeLanguage}
             onToggleCamera={handleToggleCamera}
             onToggleMute={handleToggleMute}
+            onToggleMusicMute={handleToggleMusicMute}
             onTogglePause={handleTogglePause}
           />
         )}
