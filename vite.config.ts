@@ -90,6 +90,19 @@ export default defineConfig(() => {
           enabled: false,
         },
       }),
+      {
+        name: 'resolve-social-preview-url',
+        transformIndexHtml(html: string): string {
+          const cfUrl =
+            process.env.CF_PAGES === '1' && process.env.CF_PAGES_URL?.startsWith('https://')
+              ? process.env.CF_PAGES_URL.replace(/\/+$/, '')
+              : '';
+          if (!cfUrl) {
+            return html;
+          }
+          return html.replaceAll('"/og-preview.jpg"', `"${cfUrl}/og-preview.jpg"`);
+        },
+      },
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
