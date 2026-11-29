@@ -101,7 +101,10 @@ export interface Translations {
   errEmailInUse: string;
   errInvalidCredentials: string;
   errAuthNotEnabled: string;
+  errPopupBlocked: string;
   errGenericAuth: string;
+  orDivider: string;
+  continueWithGoogle: string;
 }
 
 export const TRANSLATIONS: Record<LanguageCode, Translations> = {
@@ -204,7 +207,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     errEmailInUse: 'Этот email уже зарегистрирован — попробуйте войти.',
     errInvalidCredentials: 'Неверный email или пароль.',
     errAuthNotEnabled: 'Включите вход по Email/Password в Firebase Console (Authentication → Sign-in method).',
+    errPopupBlocked: 'Браузер заблокировал всплывающее окно. Разрешите всплывающие окна и попробуйте снова.',
     errGenericAuth: 'Не удалось выполнить вход. Попробуйте ещё раз.',
+    orDivider: 'или',
+    continueWithGoogle: 'Войти через Google',
   },
   en: {
     seoTitle: 'VEGAN RUN: GREEN MAGIC – Arcade Runner Game',
@@ -305,7 +311,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     errEmailInUse: 'This email is already registered — try signing in.',
     errInvalidCredentials: 'Incorrect email or password.',
     errAuthNotEnabled: 'Enable Email/Password sign-in in Firebase Console (Authentication → Sign-in method).',
+    errPopupBlocked: 'Popup was blocked by your browser. Please allow popups and try again.',
     errGenericAuth: 'Authentication failed. Please try again.',
+    orDivider: 'or',
+    continueWithGoogle: 'Continue with Google',
   },
   es: {
     seoTitle: 'VEGAN RUN: MAGIA VERDE – Juego Arcade Runner',
@@ -406,7 +415,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     errEmailInUse: 'Este email ya está registrado — inicia sesión.',
     errInvalidCredentials: 'Email o contraseña incorrectos.',
     errAuthNotEnabled: 'Activa Email/Password en Firebase Console (Authentication → Sign-in method).',
+    errPopupBlocked: 'El navegador bloqueó la ventana emergente. Permítelas e inténtalo de nuevo.',
     errGenericAuth: 'Error de autenticación. Inténtalo de nuevo.',
+    orDivider: 'o',
+    continueWithGoogle: 'Continuar con Google',
   },
   zh: {
     seoTitle: 'VEGAN RUN: 绿色魔法 – 趣味跑酷街机游戏',
@@ -507,7 +519,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     errEmailInUse: '该邮箱已注册，请直接登录。',
     errInvalidCredentials: '邮箱或密码错误。',
     errAuthNotEnabled: '请在 Firebase Console 中启用 Email/Password 登录方式。',
+    errPopupBlocked: '弹窗被浏览器拦截，请允许弹窗后重试。',
     errGenericAuth: '登录失败，请重试。',
+    orDivider: '或',
+    continueWithGoogle: '使用 Google 账号登录',
   },
   hi: {
     seoTitle: 'VEGAN RUN: ग्रीन मैजिक – आर्केड रनर गेम',
@@ -608,7 +623,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     errEmailInUse: 'यह ईमेल पहले से पंजीकृत है — लॉगिन करें।',
     errInvalidCredentials: 'गलत ईमेल या पासवर्ड।',
     errAuthNotEnabled: 'Firebase Console में Email/Password साइन-इन सक्षम करें।',
+    errPopupBlocked: 'ब्राउज़र ने पॉपअप ब्लॉक कर दिया। कृपया पॉपअप की अनुमति दें और पुनः प्रयास करें।',
     errGenericAuth: 'प्रमाणीकरण विफल रहा। पुनः प्रयास करें।',
+    orDivider: 'या',
+    continueWithGoogle: 'Google से जारी रखें',
   },
   ar: {
     seoTitle: 'VEGAN RUN: السحر الأخضر – لعبة جري أركيد',
@@ -709,7 +727,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     errEmailInUse: 'هذا البريد مسجل بالفعل — جرّب تسجيل الدخول.',
     errInvalidCredentials: 'البريد الإلكتروني أو كلمة المرور غير صحيحة.',
     errAuthNotEnabled: 'فعّل تسجيل الدخول بالبريد وكلمة المرور في Firebase Console.',
+    errPopupBlocked: 'حظر المتصفح النافذة المنبثقة. يُرجى السماح بالنوافذ المنبثقة والمحاولة مجدداً.',
     errGenericAuth: 'فشلت المصادقة. حاول مرة أخرى.',
+    orDivider: 'أو',
+    continueWithGoogle: 'المتابعة باستخدام Google',
   },
   pt: {
     seoTitle: 'VEGAN RUN: MAGIA VERDE – Jogo Arcade Runner',
@@ -810,7 +831,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     errEmailInUse: 'Este email já está cadastrado — tente entrar.',
     errInvalidCredentials: 'Email ou senha incorretos.',
     errAuthNotEnabled: 'Ative Email/Password no Firebase Console (Authentication → Sign-in method).',
+    errPopupBlocked: 'O navegador bloqueou o pop-up. Permita pop-ups e tente novamente.',
     errGenericAuth: 'Falha na autenticação. Tente novamente.',
+    orDivider: 'ou',
+    continueWithGoogle: 'Entrar com o Google',
   },
   fr: {
     seoTitle: 'VEGAN RUN: MAGIE VERTE – Jeu Arcade Runner',
@@ -911,7 +935,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     errEmailInUse: 'Cet email est déjà utilisé — essayez de vous connecter.',
     errInvalidCredentials: 'Email ou mot de passe incorrect.',
     errAuthNotEnabled: 'Activez Email/Password dans Firebase Console (Authentication → Sign-in method).',
+    errPopupBlocked: 'La fenêtre contextuelle a été bloquée. Autorisez les pop-ups et réessayez.',
     errGenericAuth: 'Échec de l’authentification. Réessayez.',
+    orDivider: 'ou',
+    continueWithGoogle: 'Continuer avec Google',
   },
   de: {
     seoTitle: 'VEGAN RUN: GRÜNE MAGIE – Arcade-Runner-Spiel',
@@ -1012,7 +1039,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     errEmailInUse: 'Diese E-Mail ist bereits registriert — bitte anmelden.',
     errInvalidCredentials: 'Falsche E-Mail oder falsches Passwort.',
     errAuthNotEnabled: 'Aktiviere E-Mail/Passwort in der Firebase Console.',
+    errPopupBlocked: 'Das Popup wurde vom Browser blockiert. Bitte Popups zulassen und erneut versuchen.',
     errGenericAuth: 'Anmeldung fehlgeschlagen. Bitte erneut versuchen.',
+    orDivider: 'oder',
+    continueWithGoogle: 'Mit Google anmelden',
   },
   ja: {
     seoTitle: 'VEGAN RUN: グリーンマジック – アーケードランナー',
@@ -1113,7 +1143,10 @@ export const TRANSLATIONS: Record<LanguageCode, Translations> = {
     errEmailInUse: 'このメールは既に登録されています。ログインしてください。',
     errInvalidCredentials: 'メールアドレスまたはパスワードが正しくありません。',
     errAuthNotEnabled: 'Firebase Consoleでメール/パスワード認証を有効にしてください。',
+    errPopupBlocked: 'ポップアップがブロックされました。許可してもう一度お試しください。',
     errGenericAuth: '認証に失敗しました。もう一度お試しください。',
+    orDivider: 'または',
+    continueWithGoogle: 'Googleでログイン',
   },
 };
 

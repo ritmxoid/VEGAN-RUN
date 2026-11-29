@@ -1,7 +1,9 @@
 import {
+  GoogleAuthProvider,
   User,
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
+  signInWithPopup,
   signOut,
   updateProfile,
 } from 'firebase/auth';
@@ -121,6 +123,54 @@ export async function signInPlayerWithEmail(
   return user;
 }
 
+export async function signInPlayerWithGoogle(
+  pendingStats?: Partial<RunStatsPayload>
+): Promise<User> {
+  const provider = new GoogleAuthProvider();
+  provider.setCustomParameters({ prompt: 'select_account' });
+
+  const credential = await signInWithPopup(auth, provider);
+  const user = credential.user;
+
+  const cleanName =
+    sanitizeDisplayName(user.displayName || '') ||
+    sanitizeDisplayName(user.email?.split('@')[0] || '') ||
+    'Vegan Hero';
+  const cleanEmail = sanitizeEmail(user.email || `${user.uid}@google.local`);
+
+  const userDocPath = `users/${user.uid}`;
+  const userRef = doc(db, 'users', user.uid);
+  let userSnap;
+  try {
+    userSnap = await getDoc(userRef);
+  } catch (error) {
+    handleFirestoreError(error, OperationType.GET, userDocPath);
+  }
+
+  if (!userSnap.exists()) {
+    try {
+      await setDoc(userRef, {
+        uid: user.uid,
+        displayName: cleanName,
+        email: cleanEmail,
+        createdAt: serverTimestamp(),
+        updatedAt: serverTimestamp(),
+      });
+    } catch (error) {
+      handleFirestoreError(error, OperationType.CREATE, userDocPath);
+    }
+  }
+
+  await submitPlayerScore(user, {
+    score: pendingStats?.score ?? 0,
+    badgeLevel: pendingStats?.badgeLevel ?? 0,
+    stallsCleared: pendingStats?.stallsCleared ?? 0,
+    transformedCount: pendingStats?.transformedCount ?? 0,
+  });
+
+  return user;
+}
+
 export async function signOutPlayer(): Promise<void> {
   await signOut(auth);
 }
@@ -129,9 +179,10 @@ export async function submitPlayerScore(user: User, stats: RunStatsPayload): Pro
   const leaderboardPath = `leaderboard/${user.uid}`;
   const ref = doc(db, 'leaderboard', user.uid);
   const clamped = clampStats(stats);
-  const displayName = sanitizeDisplayName(
-    user.displayName || user.email?.split('@')[0] || 'Vegan Hero'
-  );
+  const displayName =
+    sanitizeDisplayName(user.displayName || '') ||
+    sanitizeDisplayName(user.email?.split('@')[0] || '') ||
+    'Vegan Hero';
 
   let existingSnap;
   try {

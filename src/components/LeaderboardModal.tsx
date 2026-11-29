@@ -7,6 +7,7 @@ import {
   RunStatsPayload,
   registerPlayerWithEmail,
   signInPlayerWithEmail,
+  signInPlayerWithGoogle,
   signOutPlayer,
   subscribeLeaderboard,
 } from '../services/leaderboard';
@@ -94,6 +95,7 @@ export function LeaderboardModal({
       return t.errInvalidCredentials;
     }
     if (code === 'auth/operation-not-allowed') return t.errAuthNotEnabled;
+    if (code === 'auth/popup-blocked') return t.errPopupBlocked;
     return t.errGenericAuth;
   };
 
@@ -127,6 +129,27 @@ export function LeaderboardModal({
       setPassword('');
       setTab('ranking');
     } catch (err) {
+      setFormError(mapFirebaseAuthError(err));
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  const handleGoogleSignIn = async () => {
+    setFormError(null);
+    setSubmitting(true);
+    try {
+      await signInPlayerWithGoogle(pendingStats);
+      setPassword('');
+      setTab('ranking');
+    } catch (err) {
+      const code =
+        typeof err === 'object' && err !== null && 'code' in err
+          ? String((err as { code?: unknown }).code)
+          : '';
+      if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') {
+        return;
+      }
       setFormError(mapFirebaseAuthError(err));
     } finally {
       setSubmitting(false);
@@ -352,6 +375,41 @@ export function LeaderboardModal({
                 className="mt-1 min-h-[40px] text-center text-xs font-bold text-emerald-300 underline underline-offset-4 hover:text-emerald-200 cursor-pointer"
               >
                 {tab === 'register' ? t.alreadyRegisteredPrompt : t.needAccountPrompt}
+              </button>
+
+              <div className="my-0.5 flex items-center gap-3">
+                <div className="h-px flex-1 bg-white/10" />
+                <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                  {t.orDivider}
+                </span>
+                <div className="h-px flex-1 bg-white/10" />
+              </div>
+
+              <button
+                type="button"
+                onClick={handleGoogleSignIn}
+                disabled={submitting}
+                className="flex min-h-[48px] w-full items-center justify-center gap-2.5 rounded-2xl border border-white/15 bg-white px-5 py-3 text-sm font-extrabold text-slate-900 shadow-md transition hover:bg-slate-100 active:scale-95 disabled:opacity-60 cursor-pointer"
+              >
+                <svg className="h-5 w-5 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="#4285F4"
+                    d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"
+                  />
+                  <path
+                    fill="#34A853"
+                    d="M12 24c3.3 0 6.08-1.09 8.11-2.96l-3.88-3.05c-1.1.74-2.51 1.18-4.23 1.18-3.25 0-6.01-2.19-6.99-5.14H1.01v3.14C3.05 21.22 7.24 24 12 24Z"
+                  />
+                  <path
+                    fill="#FBBC05"
+                    d="M5.01 14.03a7.17 7.17 0 0 1 0-4.06V6.83H1.01a11.99 11.99 0 0 0 0 10.34l4-3.14Z"
+                  />
+                  <path
+                    fill="#EA4335"
+                    d="M12 4.83c1.8 0 3.41.62 4.68 1.83l3.51-3.51C18.07 1.19 15.3 0 12 0 7.24 0 3.05 2.78 1.01 6.83l4 3.14C5.99 7.02 8.75 4.83 12 4.83Z"
+                  />
+                </svg>
+                <span>{t.continueWithGoogle}</span>
               </button>
             </form>
           )}
